@@ -1,0 +1,50 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Large model weights & checkpoints (exceed GitHub limits or are generated artifacts)
+*.h5
+*.hdf5
+*.pt
+*.pth
+*.ckpt
+*.onnx
+*.safetensors
+test_checkpoints/
+
+# Large datasets (downloaded or local image corpora)
+cards/train/
+cards/test/
+cards/valid/
+CNN/CIFAR10/
+CNN/data/CIFAR10/
+AutoEncoder/data/
+AutoEncoder/pokemon/
+AutoEncoder/pokemon_jpg/
+ANN/Fashion_MNIST/
+ANN/data/Fashion_MNIST/
+
+# Generated test outputs & logs
+*.log
+runs/
+wandb/
+mlruns/
+optuna.db
+*.sqlite3
+
+# OS / Editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
