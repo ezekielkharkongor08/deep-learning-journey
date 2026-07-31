@@ -24,9 +24,9 @@ ENV/
 test_checkpoints/
 
 # Large datasets (downloaded or local image corpora)
-cards/train/
-cards/test/
-cards/valid/
+CNN/data/cards/train/
+CNN/data/cards/test/
+CNN/data/cards/valid/
 CNN/CIFAR10/
 CNN/data/CIFAR10/
 AutoEncoder/data/
