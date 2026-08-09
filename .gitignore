@@ -36,6 +36,10 @@ ANN/Fashion_MNIST/
 ANN/data/Fashion_MNIST/
 
 # Generated test outputs & logs
+.pytest_cache/
+history_test.csv
+history_test.json
+model.png
 *.log
 runs/
 wandb/
