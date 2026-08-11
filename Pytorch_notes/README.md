@@ -1,6 +1,11 @@
-# PyTorch Notes
+# PyTorch Foundations (`Pytorch_notes`)
 
-A step-by-step collection of foundational PyTorch notebooks covering tensors, automatic differentiation (`autograd`), `torch.nn.Module`, `Dataset` / `DataLoader`, and end-to-end training pipelines.
+**Focus:** Mastering the core building blocks of PyTorch—moving step-by-step from low-level tensor math and automatic differentiation (`autograd`) to modular `nn.Module` architectures and `DataLoader` training pipelines.
+
+## Key Skills Demonstrated
+- **Tensor Mechanics:** Device-agnostic (CPU/CUDA) tensor operations, broadcasting, reshaping, and matrix algebra.
+- **Automatic Differentiation:** Understanding computational graphs, verifying `autograd` against manual calculus, and managing gradient state (`zero_grad()`, `torch.no_grad()`).
+- **Modular Engineering:** Refactoring raw tensor training scripts into clean, reusable `nn.Module`, `Dataset`, and `DataLoader` pipelines.
 
 ## Folder Structure
 
@@ -19,16 +24,16 @@ Pytorch_notes/
 └── README.md
 ```
 
-## Notebooks Overview
+## Notebooks Breakdown
 
-| Notebook | Topic | Description |
+| Notebook | Concept | What Was Built / Learned |
 | :--- | :--- | :--- |
-| [tensors_pytorch.ipynb](notebooks/tensors_pytorch.ipynb) | **Tensors & Operations** | Creating tensors, shapes, indexing, broadcasting, math/matrix operations, and GPU/CPU device handling. |
-| [Autograd_pytorch_1.ipynb](notebooks/Autograd_pytorch_1.ipynb) | **Autograd Basics** | Introduction to PyTorch's automatic differentiation engine, `requires_grad`, computational graphs, and `backward()`. |
-| [Autograd_pytorch_2.ipynb](notebooks/Autograd_pytorch_2.ipynb) | **Autograd Deep Dive** | Manual derivative verification vs. `autograd`, gradient accumulation, clearing gradients, and `torch.no_grad()`. |
-| [NN_module.ipynb](notebooks/NN_module.ipynb) | **`nn.Module` Basics** | Building custom neural network layers and models by subclassing `torch.nn.Module`. |
-| [NN_module_containers.ipynb](notebooks/NN_module_containers.ipynb) | **`nn.Module` Containers** | Composing layers cleanly using `nn.Sequential` and modular container patterns. |
-| [Dataset_Dataloader.ipynb](notebooks/Dataset_Dataloader.ipynb) | **Dataset & DataLoader** | Implementing custom `Dataset` classes (`__len__`, `__getitem__`), transforms, and mini-batching with `DataLoader`. |
-| [Traning_pipeline.ipynb](notebooks/Traning_pipeline.ipynb) | **Manual Training Pipeline** | End-to-end binary classification training loop (Breast Cancer dataset) built from scratch using raw PyTorch tensors. |
-| [Traning_pipeline_using_nn_module.ipynb](notebooks/Traning_pipeline_using_nn_module.ipynb) | **Training with `nn.Module`** | Refactoring the training pipeline to use `nn.Module`, built-in loss functions, and `torch.optim`. |
-| [Taining_pipeline_using_dataset_and_dataloader.ipynb](notebooks/Taining_pipeline_using_dataset_and_dataloader.ipynb) | **Full Pipeline with DataLoader** | Complete mini-batch training pipeline combining `nn.Module`, `Dataset`, and `DataLoader`. |
+| [tensors_pytorch.ipynb](notebooks/tensors_pytorch.ipynb) | **Tensors & Operations** | Tensor initialization, shapes, indexing, broadcasting, math/matrix ops, and GPU/CPU device handling. |
+| [Autograd_pytorch_1.ipynb](notebooks/Autograd_pytorch_1.ipynb) | **Autograd Fundamentals** | `requires_grad`, dynamic computational graphs, and `backward()` gradient computation. |
+| [Autograd_pytorch_2.ipynb](notebooks/Autograd_pytorch_2.ipynb) | **Autograd Verification** | Manual derivative checks vs. `autograd`, gradient accumulation pitfalls, and `torch.no_grad()`. |
+| [NN_module.ipynb](notebooks/NN_module.ipynb) | **`torch.nn.Module`** | Subclassing `nn.Module` to encapsulate parameters and forward passes. |
+| [NN_module_containers.ipynb](notebooks/NN_module_containers.ipynb) | **Module Containers** | Composing multi-layer architectures cleanly using `nn.Sequential`. |
+| [Dataset_Dataloader.ipynb](notebooks/Dataset_Dataloader.ipynb) | **`Dataset` & `DataLoader`** | Custom `__len__` / `__getitem__` datasets, transforms, and shuffled mini-batch iteration. |
+| [Traning_pipeline.ipynb](notebooks/Traning_pipeline.ipynb) | **Raw Tensor Pipeline** | End-to-end binary classification loop (Breast Cancer dataset) built without `nn.Module`. |
+| [Traning_pipeline_using_nn_module.ipynb](notebooks/Traning_pipeline_using_nn_module.ipynb) | **`nn.Module` Pipeline** | Refactored training loop using `nn.Module`, built-in loss functions, and `torch.optim`. |
+| [Taining_pipeline_using_dataset_and_dataloader.ipynb](notebooks/Taining_pipeline_using_dataset_and_dataloader.ipynb) | **Production-Style Pipeline** | Full mini-batch training loop integrating `nn.Module`, `Dataset`, and `DataLoader`. |
